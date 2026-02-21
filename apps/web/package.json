@@ -1,0 +1,16 @@
+{
+  "name": "@heimdall/web",
+  "version": "0.1.0",
+  "description": "Heimdall mobile web client",
+  "main": "index.js",
+  "scripts": {
+    "dev": "http-server . -p 3000",
+    "build": "echo 'Build not yet implemented'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

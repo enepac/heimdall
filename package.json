@@ -1,0 +1,10 @@
+{
+  "name": "heimdall",
+  "version": "0.1.0",
+  "description": "Heimdall workspace",
+  "private": true,
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
